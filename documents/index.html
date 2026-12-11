@@ -3,58 +3,68 @@
 <html>
 
    <head>
-
       <meta charset="UTF-8">
-      <link rel="stylesheet" href="">
+      <link rel="stylesheet" href="../style.css">
       <title> Media Locker | Home </title>
-
    </head>
 
    <body>
 
       <header>
-
          <div class="navigationBar">
-
-            <button id="homeBtn" onclick="assignToIndex()">
-            Home
+            <button id="homeBtn" class="btn" onclick="assignToIndex()">
+               <image src="../assets/home.png" height="25px"></image>
             </button>
-
-            <button id="aboutBtn" onclick="assignToAboutUs()">
-            About us   
+            <button id="aboutBtn" class="btn" onclick="assignToAboutUs()">
+               <image src="../assets/about.png" height="25px"></image> 
             </button>
-
-            <button id="lockerBtn" onclick="assignToLocker()">
-            Locker   
+            <button id="lockerBtn" class="btn" onclick="assignToLocker()">
+               <image src="../assets/locker.png" height="25px"></image>  
             </button>
-
-            <button id="apiKeysBtn" onclick="assignToApiKeys()">
-            API Keys   
+            <button id="apiKeysBtn" class="btn" onclick="assignToApiKeys()">
+               <image src="../assets/api.png" height="25px"></image>     
             </button>
-
-            <button id="donateBtn" onclick="assignToDonate()">
-            Donate   
+            <button id="donateBtn" class="btn" onclick="assignToDonate()">
+               <image src="../assets/donate.png" height="25px"></image>
             </button>
-
-         </div>
-
-         <h1> Welcome to Media Locker </h1>
-
+         </div> 
+         <h1> Welcome to Media Locker &trade; </h1>
       </header>
       
       <main>
+         <p> Welcome to the future of online media storage. <b> Media locker &trade; </b>  is a place where creators and users alike can store important documents with encryption to protect this sensitive documents. </p>
+         <p> We have superb cyber-security to protect users information, but we also allow our users to share their <i> lockers </i> with other users or with in  other websites. </p>
+         <p> if you wish to learn more about <b> Media Locker &trade; </b> please go to the <i>info page</i></p>
+         <div class="container">
+            <div class="card">
+               <h2> User information </h2>
+                  <div class="inputGroup"> 
+                     <label for="Usrname"> username : </label> <br>
+                     <input type="text" id="usrnameInp" class="inp" name="username" placeholder="enter username here" required>            
+                  </div>
+                  <br>
+                  <div class="inputGroup"> 
+                     <label for="Passwd"> password : </label> <br>
+                     <input id="passwdInp" class="inp" name="password" placeholder="enter password here" required>
 
-        
+                  </div>
 
+                  <button id="submitUsrDataBtn" class="btn" onclick = "submitUsrData()" >  
+                     <image src="../assets/submit.png" height="30px"></image>
+                  </button>
+            </div>
+         </div>
       </main>
+ 
+      <br>
 
       <footer>
-
-
-
+         <div class="usrDataBar">
+            <image src="../assets/user.png" height="50"></image>
+         </div>
       </footer>
 
-      <script src="../scripts/pager.js"></script>
+      <script src="../scripts/js/pager.js"></script>
 
    </body>
 

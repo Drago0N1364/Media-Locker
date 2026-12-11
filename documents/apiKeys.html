@@ -15,35 +15,34 @@
       <header>
 
          <div class="navigationBar">
-
             <button id="homeBtn" class="btn" onclick="assignToIndex()">
-            Home
+               <image src="../assets/home.png" height="25px"></image>
             </button>
-
             <button id="aboutBtn" class="btn" onclick="assignToAboutUs()">
-            About us   
+               <image src="../assets/about.png" height="25px"></image> 
             </button>
-
             <button id="lockerBtn" class="btn" onclick="assignToLocker()">
-            Locker   
+               <image src="../assets/locker.png" height="25px"></image>  
             </button>
-
             <button id="apiKeysBtn" class="btn" onclick="assignToApiKeys()">
-            API Keys   
+               <image src="../assets/api.png" height="25px"></image>     
             </button>
-
             <button id="donateBtn" class="btn" onclick="assignToDonate()">
-            Donate   
-            </button> 
-
-         </div>
-
+               <image src="../assets/donate.png" height="25px"></image>
+            </button>
+         </div> 
          <h1> API Keys </h1>
 
       </header>
       
       <main>
 
+         <button id="apiGenBtn"class="btn">
+            <image src="../assets/generate.png" height="30px"> </image>
+         </button>
+
+         <h3> Your API key is :</h3>
+         <label id="showApi"></label>
         
 
       </main>
@@ -54,7 +53,8 @@
 
       </footer>
 
-      <script src="../scripts/pager.js"></script>
+      <script src="../scripts/js/pager.js"></script>
+      <script src="../scripts/js/apiKeyGenerator.js"></script>
 
    </body>
 
